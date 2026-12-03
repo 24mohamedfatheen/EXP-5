@@ -2,7 +2,7 @@
 
 | **Name:** |Mohamed Fatheen | **Reg. No.:** | 26006890|
 |---|---|---|---|
-| **Date:** | 24/11/2026| **Batch / Section:** | |
+| **Date:** | 24/11/2026| **Batch / Section:** |26ODJ102 |
 
 ---
 
